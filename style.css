@@ -1,0 +1,89 @@
+/*  1. HERO BANNER (BAGIAN ATAS WEBSITE)*/
+.hero-banner {
+    background-size: cover;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://i.pinimg.com/1200x/ff/14/05/ff1405540ec8cd1151a6aafd00dc5c03.jpg'); /* Memberikan efek lapisan gelap transparan di atas gambar agar teks putih tetap kontras dan mudah dibaca */
+    background-position: center;
+    min-height: 85vh; /*min-height agar teks panjang di HP tidak bocor */
+    display: flex; /* Menggunakan Flexbox untuk memosisikan teks ucapan selamat datang tepat di tengah-tengah banner secara otomatis */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 0 60px 0; /* Memberi ruang aman dari navbar */
+}
+
+/* 2. NAVBAR*/
+.nav-link {
+    color: #ffffff !important; /* Mengunci warna teks menu menjadi putih bersih menggunakan !important agar berhasil menimpa setelan bawaan Bootstrap */
+    font-weight: 500;
+    transition: color 0.3s ease; /* Memberikan efek transisi selama 0.3 detik agar perubahan warna teks terlihat halus dan tidak kaku */
+}
+
+.nav-link:hover {
+    color: #ffc107 !important; /* Efek interaktif: Ketika kursor mouse menyentuh menu, teks akan berubah warna menjadi kuning */
+}
+
+/* 3. DESTINASI CONTAINER (WADAH KARTU)*/
+.destinasi-container {
+    padding: 80px 0; /* Gunakan padding agar wadah melebar alami mengikuti jumlah kartu */
+    background-color: #f8f9fa;
+}
+
+/* 4. MANUAL CARD DESIGN (KARTU WISATA)*/
+
+.flex-card-group {
+    display: flex;             /* Menggunakan Flexbox untuk mengatur tata letak kartu secara horizontal */
+    flex-wrap: wrap;         /* Kartu otomatis turun ke bawah jika layar sempit */
+    justify-content: center; /* Kartu otomatis rapi di tengah */
+    gap: 30px;               /* Jarak antar kartu agar tidak dempet */
+}
+
+.manual-card {
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden; /* Memastikan gambar di dalam kartu ikut terpotong rapi mengikuti lengkungan sudut kartu */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* Memberikan efek bayangan (shadow) halus di bawah kartu agar terlihat hidup, modern, dan premium */
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    width: 100%; /* Default lebar penuh saat dibuka di HP */
+}
+
+/* Pengatur Gambar Kartu agar tingginya seragam & tidak gepeng */
+.card-img-wrapper img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Area Teks di dalam kartu */
+.card-body-manual {
+    padding: 25px;
+    text-align: center;
+}
+/* tombol detail */
+.btn-read-more {
+    display: inline-block; /* untuk memastikan tombol tetap berbentuk seperti tombol meskipun menggunakan tag <a> */
+    padding: 10px 30px;
+    background-color: #0d6efd;
+    color: white;
+    text-decoration: none; /* Menghilangkan garis bawah default pada tag link (<a>) */
+    border-radius: 50px; /* Membuat bentuk tombol menjadi bulat lonjong (kapsul) yang elegan */
+    font-weight: 600;
+    transition: 0.3s; /* Efek animasi halus saat tombol diinteraksi */
+}
+
+/* 5. RESPONSIVE MEDIA QUERY (UNTUK LAYAR LAPTOP / DESKTOP)*/
+@media (min-width: 768px) {
+    width: 320px;
+} 
+    /* Ukuran kartu dikunci 320px hanya saat dibuka di layar laptop */
+/*@media query untuk layar dengan lebar minimal 768px, biasanya
+  
+
+
+
+/* 6. GLOBAL STYLES */
+body {
+    scroll-behavior: smooth; /* Memberikan efek animasi meluncur yang mulus (smooth) ketika pengguna mengklik menu di navbar */
+    background-color: #f8f9fa;
+}
